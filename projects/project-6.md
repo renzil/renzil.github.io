@@ -13,4 +13,4 @@ summary: Founding engineer and co-founder building a SaaS marketing automation p
 description: At Slixta, I architected and built core product systems including a full-featured CRM, email and WhatsApp campaigns, workflow automations and AI-powered content generation. I also work directly with enterprise customers while owning architecture, reliability and production operations for a multi-tenant platform processing millions of daily transactions.
 ---
 
-At Slixta, I architected and built core product systems including a full-featured CRM, email and WhatsApp campaigns, workflow automations and AI-powered content generation. I also work directly with enterprise customers while owning architecture, reliability and production operations for a multi-tenant platform processing millions of daily transactions.
+At Slixta, I architected and built core product systems including a full-featured CRM, email and WhatsApp campaigns, AI-powered automations. I also work directly with enterprise customers while owning architecture, reliability and production operations for a multi-tenant platform processing millions of daily transactions.
