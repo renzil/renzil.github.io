@@ -6,7 +6,7 @@ title: Rappo
 permalink: projects/rappo
 # All dates must be YYYY-MM-DD format!
 date: 2021-07-01
-external_url: https://rappo.renzil.com
+external_url: https://github.com/rappo-ai
 labels:
   - Chatbots
   - NLP

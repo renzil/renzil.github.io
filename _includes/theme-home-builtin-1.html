@@ -15,7 +15,7 @@
     <section class="portfolio-hero">
       <p class="prompt">{{ site.data.bio.portfolio.path }}</p>
       <h1>{{ site.data.bio.portfolio.headline }}</h1>
-      <p class="lead">{{ site.data.bio.portfolio.intro }}</p>
+      <p class="lead">{{ site.data.bio.portfolio.intro | replace: "Renzil", "<strong>Renzil</strong>" }}</p>
       <p class="status">{{ site.data.bio.portfolio.status }}</p>
     </section>
 

@@ -39,10 +39,10 @@
   },
   "portfolio": {
     "path": "~/renzil/about",
-    "headline": "Hi, I’m Renzil.",
-    "intro": "Founding engineer with 17+ years of experience building products, teams, and businesses. I turn ambiguous problems into working software, own architecture and production, and stay close to customers from MVP to scale.",
+    "headline": "Let's build something intelligent.",
+    "intro": "Hi, I'm Renzil - an AI engineer and architect building AI-native and agentic solutions. I turn ambiguous problems into intelligent systems, own architecture and production, and stay close to customers from MVP to scale.",
     "status": "product · architecture · production",
-    "contactIntro": "I’m open to conversations about founding-engineer and senior engineering roles, or ambitious products that need a technical partner.",
+    "contactIntro": "Open to AI engineering and architecture roles, founding opportunities, and collaborations with teams building ambitious AI-native products.",
     "workLabel": "work",
     "awardsLabel": "awards & patents",
     "projectsLabel": "selected projects",
